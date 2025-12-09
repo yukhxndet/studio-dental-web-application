@@ -1,0 +1,45 @@
+.bgAppColor {
+    background-color: #1D364A;
+}
+
+.bgAppColor:hover {
+    background-color: #2A4E6B; /* หรือใช้ #142639 */
+}
+
+.textAppColor {
+    color: #1D364A;
+}
+
+.textAppColor:hover {
+    color: #142639; /* หรือใช้  */
+}
+
+.borderColor{
+    border-color: #1D364A;
+}
+
+.bgColor {
+    background-color: #1D364A;
+}
+
+.bgColorSoft {
+    background-color: #2A4E6B; /* หรือใช้ #142639 */
+}
+
+.textColor {
+    color: #1D364A;
+}
+
+.blink {
+    animation: fade-animation 1.5s infinite;
+  }
+  
+  @keyframes fade-animation {
+    0%, 100% {
+      opacity: 1; /* ปรากฏเต็มที่ */
+    }
+    50% {
+      opacity: 0; /* หายไป */
+    }
+  }
+  
